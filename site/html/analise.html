@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Volcano Web - Analise</title>
+
+    <link rel="stylesheet" href="../css/analise.css">
+
+    <link rel="icon" href="../img/icons/logo.ico" type="image/x-ico">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto+Mono:ital,wght@0,100..700;1,100..700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.12.1/font/bootstrap-icons.min.css">
+
+
+</head>
+<body>
+    <header>
+        <nav>
+            <div>
+                <div class="voltar"><a href="../index.html"><i class="bi bi-box-arrow-in-left"></i></a></div> &nbsp; <h2>Voltar</h2>
+            </div>
+            
+            <img src="../img/logo.png" width="25px">
+        </nav>
+    </header>
+
+    <div class="titulo-analise">
+            <h1>Receba uma Análise Gratuita do Seu Site</h1>
+            <p>Descubra como transformar sua presença online em uma máquina de conversão. Avaliação feita por especialistas da Volcano Web.</p>
+    </div>
+    <div class="hero">
+
+
+        <form action="https://formsubmit.co/volcanoweb2@gmail.com" method="POST">
+            <label for="nome">Nome Completo:</label><br>
+            <input type="text" name="nome" placeholder="Seu nome completo" required><br>
+            <label for="email">E-mail:</label><br>
+            <input type="email" name="email" placeholder="Seu e-mail" required><br>
+            <label for="telefone">Telefone:</label><br>
+            <input type="tel" name="telefone" placeholder="Telefone com DDD" required><br>
+            <label for="site">URL:</label><br>
+            <input type="url" name="site" placeholder="URL do seu site atual (caso tenha)"><br>
+            <label for="tipo_empresa">Tipo da empresa:</label><br>
+            <select name="tipo_empresa" required>
+                <option value="" disabled selected>Tipo de empresa</option>
+                <option value="prestador">Prestador de Serviço</option>
+                <option value="loja">Loja Online / E-commerce</option>
+                <option value="empresa_fisica">Empresa Física</option>
+                <option value="outros">Outros</option>
+            </select><br>
+            <label for="objetivos">Objetivos:</label><br>
+            <textarea name="objetivos" rows="5" placeholder="Quais os objetivos com o novo site?" required></textarea><br>
+            <label for="diferenciais">Diferencial:</label><br>
+            <textarea name="diferenciais" rows="4" placeholder="O que diferencia sua empresa dos concorrentes?"></textarea><br>
+
+            <!-- Segurança e configuração -->
+            <input type="hidden" name="_next" value="http://127.0.0.1:5500/site/html/thank.html">
+            <input type="hidden" name="_captcha" value="false">
+            <input type="hidden" name="_subject" value="Nova solicitação de análise gratuita">
+
+            <button type="submit">Solicitar Análise Gratuita</button>
+        </form>
+
+    </div>
+    
+
+    <footer>
+    <div class="footer-principal">
+      <div class="footer-logo">
+        <img src="../img/logo - site interativo.png" width="200px">
+      </div>
+      <div class="footer-sociais">
+        <ul>
+          <li><a href=""><i class="bi bi-facebook" style="color: #3b5998;"></i> Facebook</a></li>
+          <li><a href=""><i class="bi bi-instagram" style="color: #C13584;"></i> Instagram</a></li>
+          <li><a href=""><i class="bi bi-whatsapp" style="color: #075E54;"></i> Whatsapp</a></li>
+          <li><a href=""><i class="bi bi-tiktok"></i> Tik-Tok</a></li>
+        </ul>
+      </div>
+    </div>
+    
+    <div class="footer-empresa">
+      <h3>© 2025 Volcano Web</h3>
+      <p><b>Local:</b> <a href="https://g.co/kgs/UXdJyFy" target="_blank">R. Gov. Valadares, 446, Nova Era - MG, 35920-000 - Automóvel Clube</a></p>
+      <p><b>E-mail:</b> <a href="mailto:volcanowebcompany@gmail.com?subject=Contato%20pelo%20site&body=Olá%2C%20gostaria%20de%20saber%20mais%20sobre%20seus%20serviços.">volcanowebcompany@gmail.com</a></p>
+      <p><b>Telefone: <a href="tel:+5531999999999">(31) 9 9999-9999</a></b></p>
+    </div>
+    
+  </footer>
+</body>
+</html>

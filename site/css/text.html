@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zoando o Flamengo</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f8f9fa;
+            color: #333;
+            text-align: center;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 500px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #fff;
+            border-radius: 10px;
+            box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        h1 {
+            color: #dc3545; /* Cor do Flamengo */
+            font-size: 24px;
+        }
+
+        p {
+            font-size: 18px;
+        }
+
+        .button {
+            padding: 10px 20px;
+            background-color: #dc3545; /* Cor do Flamengo */
+            color: white;
+            border: none;
+            border-radius: 5px;
+            font-size: 16px;
+            cursor: pointer;
+            margin-top: 20px;
+        }
+
+        .button:hover {
+            background-color: #c82333;
+        }
+
+        .zoacao {
+            margin-top: 30px;
+            font-size: 20px;
+            color: #e83e8c;
+        }
+
+        .mobile-view {
+            max-width: 320px;
+            margin: 0 auto;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container mobile-view">
+    <h1>Zoando o Flamengo</h1>
+    <p>Ei, você sabia que a única coisa que o Flamengo tem ganhado ultimamente é uma rodada de piadas?</p>
+    <button class="button" onclick="mostrarZoacao()">Clique aqui para saber mais</button>
+
+    <div class="zoacao" id="zoacao" style="display:none;">
+        <p><strong>Já que o Flamengo não está jogando muito bem...</strong></p>
+        <p>Quem sabe eles poderiam tentar um campeonato de "Como perder gols fáceis"!</p>
+    </div>
+</div>
+
+<script>
+    function mostrarZoacao() {
+        var zoacao = document.getElementById('zoacao');
+        zoacao.style.display = 'block';
+    }
+</script>
+
+</body>
+</html>

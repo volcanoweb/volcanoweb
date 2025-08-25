@@ -1,0 +1,418 @@
+body, html {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Roboto Mono", monospace;
+    scroll-behavior: smooth;
+}
+
+header {
+  width: 100%;
+  height: 100%;
+}
+
+section {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    padding-bottom: 15%;
+    overflow: hidden;
+  }
+
+  nav {
+    display: flex;
+    justify-content: space-evenly;
+    background-color: rgba(0, 0, 0, 0.3);
+    padding: 25px;
+}
+
+  nav .nav-itens {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    list-style: none;
+    
+  }
+
+  nav .nav-itens a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 18px;
+    display: block;
+    padding: 10px;
+    overflow: hidden;
+  }
+  nav .nav-itens a:hover, .select {
+    color: #f87c3e;
+  }
+
+
+  nav button {
+    background-color: #fd6415;
+    color: white;
+    border: none;
+    border-radius: 15px;
+    padding: 20px;
+    font-size: large;
+    font-weight: 500;
+    cursor: pointer;
+  }
+
+  nav button:hover {
+    background-color: #ff9e6d;
+    transition: 0.5s background;
+  } 
+
+  .bg-video {
+    position: fixed;
+    right: 0;
+    bottom: 0;
+    min-width: 100%;
+    min-height: 100%;
+    z-index: -1; /* Fica atrás do conteúdo */
+    object-fit: cover;
+    background-color: black;
+  }
+
+  .overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.7); /* 👈 Camada escura */
+    z-index: -1;
+  }
+
+
+
+  .conteudo {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    z-index: 1;
+    color: white;
+    margin-left: 18%;
+    padding-top: 5%;
+    text-align: justify;
+    padding-right: 45%;
+    font-size: 2.4rem;
+    
+  }
+
+.conteudo h1 {
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 800;
+    color: #fd6415;
+}
+
+.conteudo p {
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 400;
+}
+
+.btn1 {
+    padding: 20px;
+    background-color: #fd6415;
+    color: white;
+    font-size: large;
+    font-weight: 700;
+    border: none;
+    border-radius: 20px;
+    text-align: right;
+    cursor: pointer;
+}
+
+.btn1:hover {
+    background-color: #f87c3e;
+    transition: 0.5s background;
+} 
+
+.btn2 {
+    padding: 20px;
+    background-color: rgba(0, 0, 0, 0.1);
+    border: 2px solid #fd6415;
+    color: white;
+    font-size: large;
+    font-weight: bold;
+    border-radius: 20px;
+}
+
+.btn2:hover {
+    border: 2px solid #e0e0e0;
+    transition: 0.5s border;
+    cursor: pointer;
+}
+
+.sobre-servicos {
+    background-color: #f5f5f5;
+    color: #051119;
+    align-self: center;
+}
+
+.sobre-servicos  {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+  row-gap: 20px;
+  padding: 60px;
+  padding-bottom: 10%;
+}
+
+.sobre-servicos div {
+  width: 300px;
+  margin: 0 auto;
+}
+
+#icons-cfg {
+  font-size: 50px;
+  color: #fd6415;
+}
+
+
+ /*051119 */
+  
+
+.projetos {
+  background: url("../img/mulher.jpg") no-repeat;
+  background-position: left top;
+  background-size: cover;
+  padding-bottom: 20%;
+  color: #f5f5f5;
+  padding: 20px;
+  display: flex;
+}
+
+.projetos img {
+  position: relative;
+  right: -50%;
+  bottom: 380px;
+  width: 650px;
+}
+
+.projetos .porque {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: end;
+  width: 100%;
+}
+
+.projetos .titulo-projeto {
+  text-align: justify;
+  width: 80px;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.8);
+}
+
+.projetos h1 {
+  font-size: 65px;
+  color: #f87c3e;
+
+}
+
+.projetos h2 {
+  font-weight: 600;
+  background-color: #f87c3e;
+  border-radius: 15px;
+  padding: 5px;
+  width: 500px;
+  text-align: center;
+}
+
+.cases {
+  background: #f5f5f5;
+  background-position: left top;
+  background-attachment: fixed;
+  background-size: cover;
+  color: #fd6415;
+  padding: 40px;
+  text-align: center;
+}
+
+.cases div div {
+  margin: 5px;
+  background-color: #e0e0e0;
+  box-shadow: 1px 1px 10px black;
+
+}
+
+.cases a {
+  color: #fd6415;
+  text-decoration: none;
+  font-size: medium;
+}
+
+.colunas {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+}
+
+.colunas div {
+  padding-bottom: 20px;
+}
+
+footer {
+  background-color: rgba(0, 0, 0, 0.8);
+  padding: 20px;
+  color: white;
+}
+
+footer .footer-principal {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+
+footer .footer-sociais ul {
+  display: flex;
+  list-style: none;
+}
+
+.footer-sociais a {
+  color: white;
+  text-decoration: none;
+  margin: 0px 10px;
+}
+
+.footer-empresa {
+  color: white;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.footer-empresa a {
+  text-decoration: none;
+  color: white;
+  font-weight: bold;
+}
+
+.depo {
+    height: calc(100vh - 70px);
+    background: rgba(0, 0, 0, 0.8);
+    color: black;
+}
+
+.depoimentos {
+    padding-top: 40px;
+    display: grid;
+    grid-template-columns: 500px 500px;
+    grid-template-rows: 300px 300px;
+    justify-content: center;
+    gap: 20px;
+}
+
+.depoimento1, .depoimento2, .depoimento3, .depoimento4 {
+    background-color: white;
+    border-radius: 15px;
+    padding: 20px;
+}
+
+.titulo-servicos {
+  text-align: center;
+  margin-top: 60px;
+  margin-bottom: 30px;
+}
+
+.titulo-servicos h1 {
+  font-size: 48px;
+  color: #fd6415;
+  font-weight: 800;
+  margin-bottom: 10px;
+}
+
+.titulo-servicos p {
+  font-size: 18px;
+  color: #333;
+  font-weight: 400;
+}
+
+.sobre-agencia {
+  padding: 60px 40px;
+  background-color: #f5f5f5;
+  color: #333;
+  text-align: center;
+}
+
+.sobre-agencia h1 {
+  font-size: 42px;
+  color: #fd6415;
+  margin-bottom: 20px;
+}
+
+.sobre-agencia p {
+  font-size: 18px;
+  max-width: 800px;
+  margin: 10px auto;
+}
+
+.titulo-depoimentos {
+  text-align: center;
+  padding-top: 60px;
+  padding-bottom: 20px;
+  background-color: rgba(0, 0, 0, 0.8); /* combina com o fundo da seção */
+}
+
+.titulo-depoimentos h1 {
+  font-size: 42px;
+  color: #fd6415;
+  margin-bottom: 10px;
+  text-transform: uppercase;
+}
+
+.titulo-depoimentos p {
+  font-size: 18px;
+  color: #f5f5f5;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.titulo-projetos {
+  text-align: center;
+  padding-top: 60px;
+  padding-bottom: 20px;
+  background-color: #f5f5f5; /* ou escolha uma cor que combine com a seção */
+}
+
+.titulo-projetos h1 {
+  font-size: 42px;
+  color: #fd6415;
+  margin-bottom: 10px;
+  text-transform: uppercase;
+}
+
+.titulo-projetos p {
+  font-size: 18px;
+  color: #333;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+#btnTopo {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  display: none; /* fica oculto inicialmente */
+  background-color: #fd6415;
+  color: white;
+  border: none;
+  border-radius: 50%;
+  padding: 8px 18px;
+  font-size: 24px;
+  font-weight: bold;
+  cursor: pointer;
+  z-index: 1000;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.3);
+  transition: background-color 0.3s ease;
+}
+
+#btnTopo:hover {
+  background-color: #f87c3e;
+}
+
+#comentarios {
+  clear: both;
+}
